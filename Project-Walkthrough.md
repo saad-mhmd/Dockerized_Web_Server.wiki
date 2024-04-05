@@ -18,36 +18,7 @@ The system has been divided into several microservices, each service plays a cru
      API gateway (Traefik):
          Serves as an entry point for external requests and routes them to the appropriate microservices.
 
-project-root/
-│
-├── service-utilisateur/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-│
-├── service-produit/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-│   └── product.db
-│
-├── service-commande/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-│    
-│
-├── service-paiement/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-│
-├── passerelle-api/
-│   ├── Dockerfile
-│   ├── config.yml
-│   └── 
-│
-└── docker-compose.yml    
+![image](https://github.com/saad-mhmd/Dockerized_Web_Server/assets/156656627/9c0f2597-c374-4692-a13e-369d532da0c3)
 
 How it works?
 In the terminal, access the root directory and do the docker-compose up --build command to build, (re)create or start the services.

@@ -30,6 +30,14 @@ project-root/
  │   ├── app.py
  │   └── templates
      └── product.db
+
+
+
+
+
+
+
+
 │
 ├── service-commande/
 │   ├── Dockerfile

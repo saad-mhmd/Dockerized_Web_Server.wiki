@@ -19,17 +19,17 @@ The system has been divided into several microservices, each service plays a cru
          Serves as an entry point for external requests and routes them to the appropriate microservices.
 
 project-root/
-│
-├── service-utilisateur/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-│
-├── service-produit/
-│   ├── Dockerfile
-│   ├── app.py
-│   └── templates
-    └── product.db
+ │
+ ├── service-utilisateur/
+ │   ├── Dockerfile
+ │   ├── app.py
+ │   └── templates
+ │
+ ├── service-produit/
+ │   ├── Dockerfile
+ │   ├── app.py
+ │   └── templates
+     └── product.db
 │
 ├── service-commande/
 │   ├── Dockerfile

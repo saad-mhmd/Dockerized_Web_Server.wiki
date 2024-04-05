@@ -2,15 +2,7 @@
 As part of this assignment, our goal was to design a microservices-based e-commerce system, using Docker and Docker Compose to orchestrate these services efficiently. Each microservice is dedicated to a specific function of the e-commerce platform.
 
 ### System Architecture
-The system has been divided into several microservices, each service plays a crucial role in the functioning of the platform. Here is a brief description 
-
-.---
-.---
-.---
-.---
-.---
-.---
-of each microservice:
+The system has been divided into several microservices, each service plays a crucial role in the functioning of the platform. Here is a brief description of each microservice:
      User Service:
          Manages user registration, authentication and profile information.
          Exposes an API on port 5000.

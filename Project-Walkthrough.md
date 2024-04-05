@@ -4,11 +4,11 @@ As part of this assignment, our goal was to design a microservices-based e-comme
 ### System Architecture
 The system has been divided into several microservices, each service plays a crucial role in the functioning of the platform. Here is a brief description 
 
-
-
-
-
-
+.
+.
+.
+.
+.
 of each microservice:
      User Service:
          Manages user registration, authentication and profile information.
